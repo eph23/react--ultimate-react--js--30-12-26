@@ -1,3 +1,7 @@
+function Header() {
+    return <h1>Fast React Pizza Co</h1>;
+}
+
 function Pizza() {
     return (
         <div>
@@ -8,13 +12,27 @@ function Pizza() {
     );
 }
 
+function Menu() {
+    return (
+        <div>
+            <h2>Our menu</h2>
+            <Pizza />
+        </div>
+    );
+}
+
+function Footer() {
+    return (
+        <footer>{new Date().toLocaleTimeString()} We're currently open</footer>
+    );
+}
+
 function App() {
     return (
         <div>
-            <h1>Hello</h1>
-            <Pizza />
-            <Pizza />
-            <Pizza />
+            <Header />
+            <Menu />
+            <Footer />
         </div>
     );
 }
