@@ -1,23 +1,29 @@
 function Header() {
-    return <h1>Fast React Pizza Co</h1>;
+    return (
+        <header className="header">
+            <h1>Fast React Pizza Co</h1>;
+        </header>
+    );
 }
 
 function Pizza() {
     return (
         <div>
             <img src="pizzas/focaccia.jpg" alt="" />
-            <h2>Focaccia</h2>
-            <p>Bread with italian olive oil and rosemary</p>
+            <div>
+                <h3>Focaccia</h3>
+                <p>Bread with italian olive oil and rosemary</p>
+            </div>
         </div>
     );
 }
 
 function Menu() {
     return (
-        <div>
+        <main className="menu">
             <h2>Our menu</h2>
             <Pizza />
-        </div>
+        </main>
     );
 }
 
@@ -35,7 +41,7 @@ function Footer() {
 
 function App() {
     return (
-        <div>
+        <div className="container">
             <Header />
             <Menu />
             <Footer />
