@@ -6,13 +6,16 @@ function Header() {
     );
 }
 
-function Pizza() {
+function Pizza(props) {
+    console.log(props);
+
     return (
-        <div>
-            <img src="pizzas/focaccia.jpg" alt="" />
+        <div className="pizza">
+            <img src={props.photoName} alt={props.name} />
             <div>
-                <h3>Focaccia</h3>
-                <p>Bread with italian olive oil and rosemary</p>
+                <h3>{props.name}</h3>
+                <p>{props.ingredients}</p>
+                <span>{props.price}</span>
             </div>
         </div>
     );
@@ -22,7 +25,20 @@ function Menu() {
     return (
         <main className="menu">
             <h2>Our menu</h2>
-            <Pizza />
+            <div className="pizzas">
+                <Pizza
+                    name="Focaccia"
+                    ingredients="Bread with italian olive oil and rosemary"
+                    photoName="pizzas/focaccia.jpg"
+                    price={10}
+                />
+                <Pizza
+                    name="Pizza Funghi"
+                    ingredients="Tomato, mozarella, mushrooms, and onion"
+                    photoName="pizzas/funghi.jpg"
+                    price={12}
+                />
+            </div>
         </main>
     );
 }
